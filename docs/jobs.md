@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 6, CAL. PLEVNEI, NR.159, CLADIREA A, BIROU 130, ET.1 |
 | Website | [https://www.ciklum.com](https://www.ciklum.com) |
 | Careers | [https://explore-jobs.ciklum.com](https://explore-jobs.ciklum.com) |
-| Last Scraped | 2026-11-30 |
+| Last Scraped | 2026-12-02 |
 
 ## Current Job Listings (7)
 
-_Generated: 2026-11-30T18:01:39.654Z_
+_Generated: 2026-12-02T00:53:57.714Z_
 
 ### Senior Full Stack Engineer
 
