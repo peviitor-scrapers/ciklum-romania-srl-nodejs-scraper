@@ -7,14 +7,42 @@
 | CIF | 45871772 |
 | Brand | Ciklum |
 | Status | activ |
-| Location | București |
+| Location | MUNICIPIUL BUCUREŞTI, SECTOR 6, CAL. PLEVNEI, NR.159, CLADIREA A, BIROU 130, ET.1 |
 | Website | [https://www.ciklum.com](https://www.ciklum.com) |
 | Careers | [https://explore-jobs.ciklum.com](https://explore-jobs.ciklum.com) |
-| Last Scraped | 2026-12-10 |
+| Last Scraped | 2026-12-11 |
 
-## Current Job Listings (7)
+## Current Job Listings (11)
 
-_Generated: 2026-12-10T21:47:19.533Z_
+_Generated: 2026-12-11T22:44:22.367Z_
+
+### Solution Architect
+
+- **URL:** [https://explore-jobs.ciklum.com/en/sites/ciklum-career/job/5362](https://explore-jobs.ciklum.com/en/sites/ciklum-career/job/5362)
+- **Work Mode:** remote
+- **Location:** România
+- **Status:** scraped
+
+### Expert Microsoft 365 Сopilot Trainer
+
+- **URL:** [https://explore-jobs.ciklum.com/en/sites/ciklum-career/job/5364](https://explore-jobs.ciklum.com/en/sites/ciklum-career/job/5364)
+- **Work Mode:** remote
+- **Location:** România
+- **Status:** scraped
+
+### Senior Go Engineer
+
+- **URL:** [https://explore-jobs.ciklum.com/en/sites/ciklum-career/job/5368](https://explore-jobs.ciklum.com/en/sites/ciklum-career/job/5368)
+- **Work Mode:** remote
+- **Location:** România
+- **Status:** scraped
+
+### Senior Go Engineer
+
+- **URL:** [https://explore-jobs.ciklum.com/en/sites/ciklum-career/job/5369](https://explore-jobs.ciklum.com/en/sites/ciklum-career/job/5369)
+- **Work Mode:** remote
+- **Location:** România
+- **Status:** scraped
 
 ### Senior Full Stack Engineer
 
