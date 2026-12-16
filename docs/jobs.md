@@ -14,7 +14,7 @@
 
 ## Current Job Listings (10)
 
-_Generated: 2026-12-16T01:48:40.873Z_
+_Generated: 2026-12-16T16:35:48.097Z_
 
 ### Solution Architect
 
