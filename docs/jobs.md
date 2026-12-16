@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 6, CAL. PLEVNEI, NR.159, CLADIREA A, BIROU 130, ET.1 |
 | Website | [https://www.ciklum.com](https://www.ciklum.com) |
 | Careers | [https://explore-jobs.ciklum.com](https://explore-jobs.ciklum.com) |
-| Last Scraped | 2026-12-15 |
+| Last Scraped | 2026-12-16 |
 
 ## Current Job Listings (10)
 
-_Generated: 2026-12-15T00:09:53.014Z_
+_Generated: 2026-12-16T01:48:40.873Z_
 
 ### Solution Architect
 
