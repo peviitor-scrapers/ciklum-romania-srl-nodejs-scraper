@@ -7,14 +7,14 @@
 | CIF | 45871772 |
 | Brand | Ciklum |
 | Status | activ |
-| Location | MUNICIPIUL BUCUREŞTI, SECTOR 6, CAL. PLEVNEI, NR.159, CLADIREA A, BIROU 130, ET.1 |
+| Location | București |
 | Website | [https://www.ciklum.com](https://www.ciklum.com) |
 | Careers | [https://explore-jobs.ciklum.com](https://explore-jobs.ciklum.com) |
-| Last Scraped | 2026-12-22 |
+| Last Scraped | 2026-12-23 |
 
-## Current Job Listings (8)
+## Current Job Listings (7)
 
-_Generated: 2026-12-22T13:19:16.931Z_
+_Generated: 2026-12-23T12:58:40.684Z_
 
 ### Solution Architect
 
@@ -40,13 +40,6 @@ _Generated: 2026-12-22T13:19:16.931Z_
 ### Senior Go Engineer
 
 - **URL:** [https://explore-jobs.ciklum.com/en/sites/ciklum-career/job/5369](https://explore-jobs.ciklum.com/en/sites/ciklum-career/job/5369)
-- **Work Mode:** remote
-- **Location:** România
-- **Status:** scraped
-
-### Senior DevOps Engineer
-
-- **URL:** [https://explore-jobs.ciklum.com/en/sites/ciklum-career/job/5225](https://explore-jobs.ciklum.com/en/sites/ciklum-career/job/5225)
 - **Work Mode:** remote
 - **Location:** România
 - **Status:** scraped
