@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 6, CAL. PLEVNEI, NR.159, CLADIREA A, BIROU 130, ET.1 |
 | Website | [https://www.ciklum.com](https://www.ciklum.com) |
 | Careers | [https://explore-jobs.ciklum.com](https://explore-jobs.ciklum.com) |
-| Last Scraped | 2026-12-27 |
+| Last Scraped | 2026-12-28 |
 
-## Current Job Listings (7)
+## Current Job Listings (6)
 
-_Generated: 2026-12-27T12:30:10.776Z_
+_Generated: 2026-12-28T15:20:32.586Z_
 
 ### Solution Architect
 
@@ -54,13 +54,6 @@ _Generated: 2026-12-27T12:30:10.776Z_
 ### Expert Logic Design Engineer
 
 - **URL:** [https://explore-jobs.ciklum.com/en/sites/ciklum-career/job/5002](https://explore-jobs.ciklum.com/en/sites/ciklum-career/job/5002)
-- **Work Mode:** remote
-- **Location:** România
-- **Status:** scraped
-
-### Solution Architect
-
-- **URL:** [https://explore-jobs.ciklum.com/en/sites/ciklum-career/job/4863](https://explore-jobs.ciklum.com/en/sites/ciklum-career/job/4863)
 - **Work Mode:** remote
 - **Location:** România
 - **Status:** scraped
