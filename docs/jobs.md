@@ -7,14 +7,21 @@
 | CIF | 45871772 |
 | Brand | Ciklum |
 | Status | activ |
-| Location | MUNICIPIUL BUCUREŞTI, SECTOR 6, CAL. PLEVNEI, NR.159, CLADIREA A, BIROU 130, ET.1 |
+| Location | București |
 | Website | [https://www.ciklum.com](https://www.ciklum.com) |
 | Careers | [https://explore-jobs.ciklum.com](https://explore-jobs.ciklum.com) |
-| Last Scraped | 2026-12-28 |
+| Last Scraped | 2026-12-29 |
 
-## Current Job Listings (6)
+## Current Job Listings (7)
 
-_Generated: 2026-12-28T15:20:32.586Z_
+_Generated: 2026-12-29T14:23:54.984Z_
+
+### Senior Data Scientist
+
+- **URL:** [https://explore-jobs.ciklum.com/en/sites/ciklum-career/job/5481](https://explore-jobs.ciklum.com/en/sites/ciklum-career/job/5481)
+- **Work Mode:** remote
+- **Location:** România
+- **Status:** scraped
 
 ### Solution Architect
 
